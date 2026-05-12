@@ -1,0 +1,46 @@
+{
+  "project_info": {
+    "project_number": "671622681195",
+    "project_id": "kreeda-app-7b53c",
+    "storage_bucket": "kreeda-app-7b53c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:671622681195:android:13a0ed64ec3e2f884d572e",
+        "android_client_info": {
+          "package_name": "com.example.kreeda_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "671622681195-prr01n16faj2fsc1nvc9dncm2os2j1jk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD64jowSMeGmF73adyH7wKK9iVBe8TQM5k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "671622681195-prr01n16faj2fsc1nvc9dncm2os2j1jk.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "671622681195-fu8qvvrqcamogvh2kkk0movirt4s35vd.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.kreedaApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

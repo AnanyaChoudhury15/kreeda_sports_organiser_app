@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>KREEDA-ANKANA | Ground Booking</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+    body {
+      font-family: 'Lexend', sans-serif;
+      background-color: #131313;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .neo-shadow-primary {
+      box-shadow: 4px 4px 0px 0px rgba(75, 226, 119, 1);
+    }
+    .neo-shadow-secondary {
+      box-shadow: 4px 4px 0px 0px rgba(255, 179, 173, 1);
+    }
+    .neo-border-thick {
+      border-width: 2px;
+    }
+  </style>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-secondary-container": "#ffaea8",
+            "inverse-surface": "#e2e2e2",
+            "surface-dim": "#131313",
+            "on-background": "#e2e2e2",
+            "on-secondary": "#68000a",
+            "error": "#ffb4ab",
+            "tertiary-fixed-dim": "#c6c6c7",
+            "on-tertiary-container": "#3e4041",
+            "inverse-primary": "#006e2f",
+            "outline": "#869585",
+            "on-surface": "#e2e2e2",
+            "on-error": "#690005",
+            "surface-container-lowest": "#0e0e0e",
+            "surface-container-high": "#2a2a2a",
+            "primary": "#4be277",
+            "secondary-fixed-dim": "#ffb3ad",
+            "primary-fixed-dim": "#4ae176",
+            "surface": "#131313",
+            "on-secondary-fixed": "#410004",
+            "surface-container": "#1f1f1f",
+            "secondary": "#ffb3ad",
+            "tertiary-fixed": "#e2e2e2",
+            "primary-fixed": "#6bff8f",
+            "surface-tint": "#4ae176",
+            "on-primary-fixed-variant": "#005321",
+            "on-error-container": "#ffdad6",
+            "background": "#131313",
+            "on-primary": "#003915",
+            "outline-variant": "#3d4a3d",
+            "inverse-on-surface": "#303030",
+            "secondary-container": "#a40217",
+            "on-primary-fixed": "#002109",
+            "tertiary": "#c7c7c7",
+            "on-secondary-fixed-variant": "#930013",
+            "on-tertiary-fixed": "#1a1c1c",
+            "on-surface-variant": "#bccbb9",
+            "surface-container-highest": "#353535",
+            "secondary-fixed": "#ffdad7",
+            "on-primary-container": "#004b1e",
+            "surface-bright": "#393939",
+            "primary-container": "#22c55e",
+            "tertiary-container": "#abacac",
+            "surface-container-low": "#1b1b1b",
+            "on-tertiary": "#2f3131",
+            "on-tertiary-fixed-variant": "#454747",
+            "surface-variant": "#353535",
+            "error-container": "#93000a"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "margin": "20px",
+            "md": "16px",
+            "xl": "40px",
+            "lg": "24px",
+            "unit": "4px",
+            "sm": "8px",
+            "xs": "4px",
+            "gutter": "16px"
+          },
+          "fontFamily": {
+            "h1": ["Lexend"],
+            "display": ["Lexend"],
+            "body-lg": ["Lexend"],
+            "label-sm": ["Lexend"],
+            "h2": ["Lexend"],
+            "body-md": ["Lexend"],
+            "button": ["Lexend"]
+          },
+          "fontSize": {
+            "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+            "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+            "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+            "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+            "h2": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+            "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+            "button": ["18px", {"lineHeight": "1", "fontWeight": "700"}]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="flex justify-between items-center w-full px-margin py-md bg-background dark:bg-background border-b-2 border-on-background dark:border-on-background sticky top-0 z-50">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="sports_kabaddi">sports_kabaddi</span>
+<h1 class="font-display text-h1 font-extrabold text-primary dark:text-primary tracking-tighter uppercase">KREEDA-ANKANA</h1>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</div>
+</header>
+<main class="px-margin pt-lg space-y-lg"><div class="relative overflow-hidden h-64 border-2 border-on-background neo-shadow-primary mb-lg group">
+<img alt="Ground Venue" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A gritty, floodlit local kabaddi ground at dusk with rich brown soil and vibrant green perimeter markings. The lighting is dramatic and high-contrast, capturing the raw energy of a village sports venue. The atmosphere is intense and communal, showcasing a professional neo-brutalist aesthetic with deep shadows and sharp, powerful highlights on the court surface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuArFmLYA1u0QW5Vd_4Xzv0FdE8g_smv7P207ym01JHCzv2aewhoBZCRlGd4nGYsbEam675mc_lOvTirXbRQLzR51nDhUk7qTDkgsjNny58fGadGukFrYHz3gKP1BJPMSREwELnPoV8yUWkqYkK52fqE7TSJQPFHl89vSoKEgWgVqv5orb4DP8WLzZQyOkuoBSGSJIxCg07fCGae4xlNq1KUTMTfAmSiKwHXSyeWPqJgEICH4hWkcB71D9kbS9-ZAhWG-irYPYiKBNU"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full">
+<span class="bg-primary text-on-primary px-sm py-xs font-label-sm uppercase inline-block mb-sm">Premium Venue</span>
+<h3 class="font-display text-h1 text-on-background uppercase tracking-tighter">THE ARENA TURF</h3>
+<p class="font-body-md text-on-surface-variant max-w-md">The pride of the village. Fully floodlit, regulation-sized stadium for night matches and regional tournaments.</p>
+</div>
+</div>
+<!-- Header Section -->
+<div class="flex flex-col space-y-xs">
+<h2 class="font-h2 text-h2 text-primary uppercase">Ground Calendar</h2>
+<p class="font-body-md text-on-surface-variant">VILLAGE STADIUM • MAIN TURF</p>
+</div>
+<!-- Date Selector (Horizontal Scroll) -->
+<div class="flex overflow-x-auto gap-md pb-md no-scrollbar">
+<div class="flex-shrink-0 w-20 py-md flex flex-col items-center justify-center bg-primary text-on-primary border-2 border-on-background neo-shadow-primary">
+<span class="font-label-sm uppercase">Oct</span>
+<span class="font-h2 text-h2">12</span>
+<span class="font-label-sm uppercase">Today</span>
+</div>
+<div class="flex-shrink-0 w-20 py-md flex flex-col items-center justify-center bg-surface-container border-2 border-on-background">
+<span class="font-label-sm uppercase">Oct</span>
+<span class="font-h2 text-h2">13</span>
+<span class="font-label-sm uppercase">Sun</span>
+</div>
+<div class="flex-shrink-0 w-20 py-md flex flex-col items-center justify-center bg-surface-container border-2 border-on-background">
+<span class="font-label-sm uppercase">Oct</span>
+<span class="font-h2 text-h2">14</span>
+<span class="font-label-sm uppercase">Mon</span>
+</div>
+<div class="flex-shrink-0 w-20 py-md flex flex-col items-center justify-center bg-surface-container border-2 border-on-background">
+<span class="font-label-sm uppercase">Oct</span>
+<span class="font-h2 text-h2">15</span>
+<span class="font-label-sm uppercase">Tue</span>
+</div>
+</div>
+<!-- Time Slot Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- 06:00 AM - Booked -->
+<div class="flex flex-col border-2 border-on-background bg-surface-container">
+<div class="bg-secondary-container p-sm border-b-2 border-on-background">
+<span class="font-label-sm uppercase text-on-secondary">06:00 AM - 07:00 AM</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div>
+<h3 class="font-h2 text-h2 text-secondary uppercase">Village Tigers</h3>
+<p class="font-label-sm text-on-surface-variant">MATCH PRACTICE • KABADDI</p>
+</div>
+<div class="w-12 h-12 bg-secondary flex items-center justify-center neo-shadow-secondary border-2 border-on-background">
+<span class="material-symbols-outlined text-on-secondary" data-icon="lock">lock</span>
+</div>
+</div>
+</div>
+<!-- 07:00 AM - Available -->
+<div class="flex flex-col border-2 border-on-background bg-surface-container">
+<div class="bg-primary-container p-sm border-b-2 border-on-background">
+<span class="font-label-sm uppercase text-on-primary">07:00 AM - 08:00 AM</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div>
+<h3 class="font-h2 text-h2 text-primary uppercase">Available</h3>
+<p class="font-label-sm text-on-surface-variant">OPEN FOR BOOKING</p>
+</div>
+<button class="w-12 h-12 bg-primary flex items-center justify-center neo-shadow-primary border-2 border-on-background active:translate-y-1 transition-all">
+<span class="material-symbols-outlined text-on-primary" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- 08:00 AM - Booked -->
+<div class="flex flex-col border-2 border-on-background bg-surface-container">
+<div class="bg-secondary-container p-sm border-b-2 border-on-background">
+<span class="font-label-sm uppercase text-on-secondary">08:00 AM - 09:00 AM</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div>
+<h3 class="font-h2 text-h2 text-secondary uppercase">Rising Stars</h3>
+<p class="font-label-sm text-on-surface-variant">COACHING CAMP • KHO-KHO</p>
+</div>
+<div class="w-12 h-12 bg-secondary flex items-center justify-center neo-shadow-secondary border-2 border-on-background">
+<span class="material-symbols-outlined text-on-secondary" data-icon="lock">lock</span>
+</div>
+</div>
+</div>
+<!-- 09:00 AM - Available -->
+<div class="flex flex-col border-2 border-on-background bg-surface-container">
+<div class="bg-primary-container p-sm border-b-2 border-on-background">
+<span class="font-label-sm uppercase text-on-primary">09:00 AM - 10:00 AM</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div>
+<h3 class="font-h2 text-h2 text-primary uppercase">Available</h3>
+<p class="font-label-sm text-on-surface-variant">OPEN FOR BOOKING</p>
+</div>
+<button class="w-12 h-12 bg-primary flex items-center justify-center neo-shadow-primary border-2 border-on-background active:translate-y-1 transition-all">
+<span class="material-symbols-outlined text-on-primary" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- 10:00 AM - Available -->
+<div class="flex flex-col border-2 border-on-background bg-surface-container">
+<div class="bg-primary-container p-sm border-b-2 border-on-background">
+<span class="font-label-sm uppercase text-on-primary">10:00 AM - 11:00 AM</span>
+</div>
+<div class="p-md flex justify-between items-center">
+<div>
+<h3 class="font-h2 text-h2 text-primary uppercase">Available</h3>
+<p class="font-label-sm text-on-surface-variant">OPEN FOR BOOKING</p>
+</div>
+<button class="w-12 h-12 bg-primary flex items-center justify-center neo-shadow-primary border-2 border-on-background active:translate-y-1 transition-all">
+<span class="material-symbols-outlined text-on-primary" data-icon="add">add</span>
+</button>
+</div>
+</div>
+<!-- Ground Info Hero (Asymmetric Layout) -->
+</div>
+</main>
+<!-- Sticky Action Button -->
+<div class="fixed bottom-24 right-margin z-40">
+<button class="bg-primary text-on-primary font-button px-lg py-md border-2 border-on-background flex items-center gap-sm neo-shadow-primary active:translate-y-1 transition-all">
+<span class="material-symbols-outlined" data-icon="event_available">event_available</span>
+      BOOK SLOT
+    </button>
+</div>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter py-sm bg-background dark:bg-background border-t-2 border-on-background dark:border-on-background">
+<a class="flex flex-col items-center justify-center bg-primary dark:bg-primary text-on-primary dark:text-on-primary p-sm border-2 border-on-background shadow-[4px_4px_0px_0px_rgba(75,226,119,1)] active:translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm text-label-sm uppercase">Booking</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-sm hover:bg-surface-container-highest dark:hover:bg-surface-container-highest active:translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="sports_handball">sports_handball</span>
+<span class="font-label-sm text-label-sm uppercase">Challenges</span>
+</a>
+<a class="flex flex-col items-center justify-center text-on-surface-variant dark:text-on-surface-variant p-sm hover:bg-surface-container-highest dark:hover:bg-surface-container-highest active:translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-label-sm text-label-sm uppercase">Scores</span>
+</a>
+</nav>
+</body></html>

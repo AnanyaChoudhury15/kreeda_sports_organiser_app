@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "primary-fixed": "#6bff8f",
+                    "tertiary-fixed": "#e2e2e2",
+                    "surface": "#131313",
+                    "surface-dim": "#131313",
+                    "primary-container": "#22c55e",
+                    "secondary-fixed": "#ffdad7",
+                    "inverse-primary": "#006e2f",
+                    "inverse-surface": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-container-highest": "#353535",
+                    "surface-container-lowest": "#0e0e0e",
+                    "primary": "#4be277",
+                    "on-secondary-container": "#ffaea8",
+                    "error-container": "#93000a",
+                    "secondary-fixed-dim": "#ffb3ad",
+                    "outline": "#869585",
+                    "on-error": "#690005",
+                    "on-tertiary-container": "#3e4041",
+                    "surface-variant": "#353535",
+                    "surface-container-low": "#1b1b1b",
+                    "on-tertiary": "#2f3131",
+                    "tertiary-container": "#abacac",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed": "#410004",
+                    "on-primary-fixed": "#002109",
+                    "on-primary-container": "#004b1e",
+                    "surface-tint": "#4ae176",
+                    "surface-container": "#1f1f1f",
+                    "primary-fixed-dim": "#4ae176",
+                    "on-surface": "#e2e2e2",
+                    "on-surface-variant": "#bccbb9",
+                    "on-primary-fixed-variant": "#005321",
+                    "inverse-on-surface": "#303030",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-secondary-fixed-variant": "#930013",
+                    "on-primary": "#003915",
+                    "error": "#ffb4ab",
+                    "surface-bright": "#393939",
+                    "surface-container-high": "#2a2a2a",
+                    "on-secondary": "#68000a",
+                    "secondary": "#ffb3ad",
+                    "outline-variant": "#3d4a3d",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "tertiary": "#c7c7c7",
+                    "on-background": "#e2e2e2",
+                    "secondary-container": "#a40217",
+                    "background": "#131313"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "unit": "4px",
+                    "margin": "20px",
+                    "lg": "24px",
+                    "xl": "40px",
+                    "sm": "8px",
+                    "gutter": "16px",
+                    "xs": "4px",
+                    "md": "16px"
+            },
+            "fontFamily": {
+                    "h1": ["Lexend"],
+                    "body-md": ["Lexend"],
+                    "button": ["Lexend"],
+                    "body-lg": ["Lexend"],
+                    "h2": ["Lexend"],
+                    "display": ["Lexend"],
+                    "label-sm": ["Lexend"]
+            },
+            "fontSize": {
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "button": ["18px", {"lineHeight": "1", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "h2": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .neo-shadow {
+        box-shadow: 4px 4px 0px 0px rgba(75, 226, 119, 1);
+      }
+      .neo-shadow-red {
+        box-shadow: 4px 4px 0px 0px rgba(164, 2, 23, 1);
+      }
+      .neo-input-focus:focus-within {
+        box-shadow: 4px 4px 0px 0px rgba(75, 226, 119, 1);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md min-h-screen flex flex-col items-center justify-center">
+<!-- Header (Suppressed Nav - Transactional Screen) -->
+<header class="fixed top-0 left-0 w-full flex justify-center items-center py-xl bg-background z-10">
+<div class="flex flex-col items-center gap-sm">
+<span class="material-symbols-outlined text-primary text-[48px]" style="font-variation-settings: 'FILL' 1;">sports_kabaddi</span>
+<h1 class="font-display text-display text-primary tracking-tighter uppercase">KREEDA-ANKANA</h1>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="w-full max-w-[480px] px-margin mt-xl flex flex-col gap-xl">
+<!-- Hero Image (Contextual to Sporty Grit) -->
+<div class="w-full h-[240px] overflow-hidden border-2 border-on-background bg-surface-container-lowest">
+<img alt="Community Sports Ground" class="w-full h-full object-cover grayscale contrast-125 opacity-80" data-alt="A cinematic, low-angle shot of a local outdoor sports arena at dusk. The scene is bathed in high-contrast stadium floodlights that cast dramatic, long shadows across the rugged ground. The color palette is dominated by deep blacks and cool greys, punctuated by vibrant green accents from the field markings. The mood is intense, urgent, and communal, perfectly capturing the raw energy of grassroots athletics in a neo-brutalist visual style." src="https://lh3.googleusercontent.com/aida/ADBb0ui8C_XQhPY6MgvZ3GTTOFnbRCIYSKAhaOO-8ip5WSsgDYzaSZzUXOS7M9f9aOwC4KcuNNVATYZn2H0VBLQWmZ2cq19DFhvLoCUui0TXZVNxwjewmNPPZDr1ioXpq1TqjgzGyw4i5-z5Tp9-9l6PLOYtXv8nz0M_apLDzDZq_-Zpu1MeghYj3eJrkzVsfcXB7P2rYVQmtDPRbD6dUtC6tWlW5rYwwzCpZ0XdLVwMIxIp7FJ367s7FbZIZRxOZn2oIon_nD8bzODNnQ"/>
+</div>
+<!-- Login Form Section -->
+<section class="flex flex-col gap-lg">
+<div class="space-y-xs">
+<h2 class="font-h1 text-h1 uppercase">TEAM LOGIN</h2>
+<p class="font-body-md text-on-surface-variant">Enter the Login email id/phone number to access your bookings and challenges.</p>
+</div>
+<form class="flex flex-col gap-md">
+<!-- Input Field -->
+<div class="neo-input-focus group flex flex-col bg-surface border-2 border-on-background p-sm transition-all">
+<label class="font-label-sm text-label-sm uppercase text-on-surface-variant mb-xs">Email or Phone Number</label>
+<input class="bg-transparent border-none text-on-surface font-h2 text-h2 focus:ring-0 p-0 placeholder:text-surface-variant" placeholder="ATHLETE_ID_001" type="text"/>
+</div>
+<!-- Primary Action -->
+<button class="bg-primary text-on-primary font-button text-button py-lg border-2 border-on-background neo-shadow active:translate-y-1 active:shadow-none transition-all uppercase">LOGIN</button>
+</form>
+<!-- Divider -->
+<div class="flex items-center gap-md py-sm">
+<div class="h-[2px] grow bg-on-background"></div>
+<span class="font-label-sm text-label-sm uppercase">Or Connect Via</span>
+<div class="h-[2px] grow bg-on-background"></div>
+</div>
+<!-- Social Logins -->
+<div class="grid grid-cols-2 gap-gutter">
+<button class="flex items-center justify-center gap-sm bg-surface-container border-2 border-on-background py-md font-button text-button hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">google</span>
+                    GOOGLE
+                </button>
+<button class="flex items-center justify-center gap-sm bg-surface-container border-2 border-on-background py-md font-button text-button hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined">social_leaderboard</span>
+                    FACEBOOK
+                </button>
+</div>
+</section>
+<!-- Footer Action -->
+<section class="flex flex-col items-center gap-md pt-lg border-t-2 border-on-background">
+<p class="font-body-md text-on-surface-variant">Representing a new squad?</p>
+<button class="w-full bg-secondary-container text-on-surface font-button text-button py-md border-2 border-on-background neo-shadow-red active:translate-y-1 active:shadow-none transition-all uppercase">
+                Register a New Team
+            </button>
+<a class="font-label-sm text-label-sm uppercase text-primary-fixed underline hover:text-primary transition-colors" href="#">Forgot Access Code?</a>
+</section>
+</main>
+<!-- Visual Anchor Decorations -->
+<div class="fixed bottom-0 left-0 w-full h-unit bg-primary opacity-50"></div>
+</body></html>

@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#ffaea8",
+                    "inverse-surface": "#e2e2e2",
+                    "surface-dim": "#131313",
+                    "on-background": "#e2e2e2",
+                    "on-secondary": "#68000a",
+                    "error": "#ffb4ab",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-tertiary-container": "#3e4041",
+                    "inverse-primary": "#006e2f",
+                    "outline": "#869585",
+                    "on-surface": "#e2e2e2",
+                    "on-error": "#690005",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-high": "#2a2a2a",
+                    "primary": "#4be277",
+                    "secondary-fixed-dim": "#ffb3ad",
+                    "primary-fixed-dim": "#4ae176",
+                    "surface": "#131313",
+                    "on-secondary-fixed": "#410004",
+                    "surface-container": "#1f1f1f",
+                    "secondary": "#ffb3ad",
+                    "tertiary-fixed": "#e2e2e2",
+                    "primary-fixed": "#6bff8f",
+                    "surface-tint": "#4ae176",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error-container": "#ffdad6",
+                    "background": "#131313",
+                    "on-primary": "#003915",
+                    "outline-variant": "#3d4a3d",
+                    "inverse-on-surface": "#303030",
+                    "secondary-container": "#a40217",
+                    "on-primary-fixed": "#002109",
+                    "tertiary": "#c7c7c7",
+                    "on-secondary-fixed-variant": "#930013",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-surface-variant": "#bccbb9",
+                    "surface-container-highest": "#353535",
+                    "secondary-fixed": "#ffdad7",
+                    "on-primary-container": "#004b1e",
+                    "surface-bright": "#393939",
+                    "primary-container": "#22c55e",
+                    "tertiary-container": "#abacac",
+                    "surface-container-low": "#1b1b1b",
+                    "on-tertiary": "#2f3131",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-variant": "#353535",
+                    "error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin": "20px",
+                    "md": "16px",
+                    "xl": "40px",
+                    "lg": "24px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "h1": ["Lexend"],
+                    "display": ["Lexend"],
+                    "body-lg": ["Lexend"],
+                    "label-sm": ["Lexend"],
+                    "h2": ["Lexend"],
+                    "body-md": ["Lexend"],
+                    "button": ["Lexend"]
+            },
+            "fontSize": {
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "button": ["18px", {"lineHeight": "1", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+      .neo-brutalist-shadow {
+        box-shadow: 4px 4px 0px 0px rgba(75, 226, 119, 1);
+      }
+      .neo-brutalist-border {
+        border: 2px solid #e2e2e2;
+      }
+      .match-divider {
+        border-bottom: 2px solid #e2e2e2;
+      }
+      .scoreboard-num {
+        font-family: 'Lexend', sans-serif;
+        font-weight: 800;
+        font-size: 2.5rem;
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="bg-background text-primary font-h2 text-h2 uppercase docked full-width top-0 border-b-2 border-on-background flex justify-between items-center w-full px-margin py-md sticky z-50">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="sports_kabaddi">sports_kabaddi</span>
+<span class="font-display text-h1 font-extrabold text-primary tracking-tighter">KREEDA-ANKANA</span>
+</div>
+<div class="flex items-center gap-md">
+<span class="material-symbols-outlined text-primary" data-icon="notifications">notifications</span>
+</div>
+</header>
+<main class="px-margin pt-lg space-y-xl">
+<!-- Leaderboard Section -->
+<section class="space-y-md">
+<div class="flex items-end justify-between">
+<h2 class="font-h1 text-h1 uppercase tracking-tighter border-l-4 border-primary pl-sm">LEADERBOARD</h2>
+<span class="font-label-sm text-label-sm text-primary uppercase">Season 04</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-md">
+<!-- Rank 1 -->
+<div class="bg-surface-container neo-brutalist-border p-md flex flex-col items-center relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-on-primary font-h2 px-sm py-xs">#1</div>
+<img class="w-20 h-20 rounded-full border-2 border-primary object-cover mb-sm" data-alt="A gritty, high-contrast action portrait of a local volleyball team cheering in a dark gymnasium with intense green neon lighting accents. The style is raw and community-focused, featuring hard shadows and vibrant, saturated colors that reflect the neo-brutalist energy of the sports app. The athletes wear simple jerseys in a dark environment illuminated by a single spotlight." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCM7KYesaJurOOW505BLP7Vg5VD8Bi_0BsLFU84ehQb0I6j_pjTO8FaD1ILWhkLQBMLK6y9Vz_xZo9kAX62uGH8DzinvNME6C8OikrOia7Xs-XgXma6f7-wlvOEpAHeDbV11ouvQW2aj4MWj-Hi4yQvwJjC7KU-9yj5AKZtP_Yn-dLsBL9UOLkuiigqbPA1_6CPxXZ-e7kD7q7TNDw3xwnHsqToGUnO4I46JUhI8_agnKLN6JLfkf17aRwIF9tcMf4GiBBRtwpVTik"/>
+<h3 class="font-h2 text-h2 uppercase text-center">BENGALURU BULLS</h3>
+<p class="font-display text-h2 text-primary">2,450 PTS</p>
+</div>
+<!-- Rank 2 -->
+<div class="bg-surface-container neo-brutalist-border p-md flex flex-col items-center relative">
+<div class="absolute top-0 right-0 bg-secondary text-on-secondary font-h2 px-sm py-xs">#2</div>
+<img class="w-20 h-20 rounded-full border-2 border-secondary object-cover mb-sm" data-alt="A close-up of a rustic village cricket team holding a worn wooden bat on a sun-drenched dirt field. The lighting is harsh and dramatic, emphasizing the textures of the gear and the determination in the players' stances. Deep blacks and vibrant red highlights dominate the scene, maintaining the aggressive neo-brutalist aesthetic of the brand identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALGIjraPR9whJQKRyf25MnThYcvEsM_EMrjG-c_DSsSwGwUlwHwkw-A40qOnjJMizayVLfAH6-zzd8LEzIvX-_gBa5RphcGWI5L8xZLfP1ZFTsaMWW6LswSkOqjveXwTzMUcxMFQgmS5n9CWklbo4XTjv5OzmPEADgNaD4cQR0eINCF8qyzhVTaBKipVVpwSLB0q7pJPX331XfH4sexc2Ia2xaPrt-8vug5Q281so0nJgRac-ajUo1dDBuO82XFDZi39TNZQlsKXs"/>
+<h3 class="font-h2 text-h2 uppercase text-center">MYSORE WARRIORS</h3>
+<p class="font-display text-h2 text-secondary">2,120 PTS</p>
+</div>
+<!-- Rank 3 -->
+<div class="bg-surface-container neo-brutalist-border p-md flex flex-col items-center relative">
+<div class="absolute top-0 right-0 bg-tertiary-container text-on-tertiary font-h2 px-sm py-xs">#3</div>
+<img class="w-20 h-20 rounded-full border-2 border-on-background object-cover mb-sm" data-alt="A group of kabaddi players in mid-action on a dusty outdoor ground at sunset. The lighting is low-key with long shadows and brilliant highlights on the dust particles. The overall mood is intense and athletic, with a color palette that blends deep earth tones with the sharp primary green and red accents of the design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB31KhXnv-RuO2sNrAWywgdPMGkH54M8PMF734FSoh04BQDUf1WJgMu09Bl-xT26ik3b-umtWD6pPNGTwzoNUNtk-xJkMeN5zr5PF7RpfKSQSqCVGtK0e1E-rGm9bMJ94VHyl1ZrOsnRUU2y7U6BcWUaZTLwOzfo79D1AWb9PTkttXmpXEGI9-Sz4IA0yq_kuMC0jaxhxZvTgr34tcAjVP5URIk4SaEW9RZHl_BtStRvfkEqQQaS2HqgQUi3BIWY3Hf4omP0AhcpZw"/>
+<h3 class="font-h2 text-h2 uppercase text-center">HUBLI TIGERS</h3>
+<p class="font-display text-h2 text-on-background">1,980 PTS</p>
+</div>
+</div>
+</section>
+<!-- Match Results Section -->
+<section class="space-y-md">
+<div class="flex items-center justify-between">
+<h2 class="font-h1 text-h1 uppercase tracking-tighter border-l-4 border-secondary pl-sm">MATCH RESULTS</h2>
+<div class="flex gap-xs">
+<span class="bg-primary text-on-primary px-sm py-xs font-label-sm uppercase">LATEST</span>
+<span class="bg-surface-container-highest text-on-surface px-sm py-xs font-label-sm uppercase">HISTORY</span>
+</div>
+</div>
+<div class="space-y-gutter">
+<!-- Result Card 1: Cricket -->
+<div class="bg-surface-container-low neo-brutalist-border overflow-hidden">
+<div class="bg-surface-container-highest px-md py-xs flex justify-between items-center match-divider">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="sports_cricket">sports_cricket</span>
+<span class="font-label-sm text-label-sm uppercase">District Semi-Final</span>
+</div>
+<span class="font-label-sm text-label-sm opacity-60">TODAY, 14:30</span>
+</div>
+<div class="p-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+<div class="md:col-span-4 flex items-center justify-between md:justify-end gap-md">
+<span class="font-h2 text-h2 uppercase text-right">MANGALORE PIRATES</span>
+<div class="w-12 h-12 bg-primary flex items-center justify-center neo-brutalist-border">
+<span class="material-symbols-outlined text-on-primary" data-icon="shield">shield</span>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col items-center">
+<div class="flex items-center gap-md">
+<span class="scoreboard-num text-primary">156/3</span>
+<span class="font-h1 opacity-30 text-h1">VS</span>
+<span class="scoreboard-num text-on-background">152/9</span>
+</div>
+<div class="bg-primary text-on-primary px-lg py-xs font-button uppercase mt-xs">PIRATES WIN BY 7 WICKETS</div>
+</div>
+<div class="md:col-span-4 flex items-center justify-between md:justify-start gap-md">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center neo-brutalist-border">
+<span class="material-symbols-outlined text-on-surface" data-icon="swords">swords</span>
+</div>
+<span class="font-h2 text-h2 uppercase">DHARWAD DRAGONS</span>
+</div>
+</div>
+</div>
+<!-- Result Card 2: Kabaddi -->
+<div class="bg-surface-container-low neo-brutalist-border overflow-hidden">
+<div class="bg-surface-container-highest px-md py-xs flex justify-between items-center match-divider">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="sports_kabaddi">sports_kabaddi</span>
+<span class="font-label-sm text-label-sm uppercase">Local Scrimmage</span>
+</div>
+<span class="font-label-sm text-label-sm opacity-60">YESTERDAY</span>
+</div>
+<div class="p-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+<div class="md:col-span-4 flex items-center justify-between md:justify-end gap-md">
+<span class="font-h2 text-h2 uppercase text-right opacity-60">KOLAR KINGS</span>
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center neo-brutalist-border opacity-60">
+<span class="material-symbols-outlined text-on-surface" data-icon="groups">groups</span>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col items-center">
+<div class="flex items-center gap-md">
+<span class="scoreboard-num opacity-60">34</span>
+<span class="font-h1 opacity-30 text-h1">-</span>
+<span class="scoreboard-num text-primary">42</span>
+</div>
+<div class="bg-primary text-on-primary px-lg py-xs font-button uppercase mt-xs">TITANS DOMINATED</div>
+</div>
+<div class="md:col-span-4 flex items-center justify-between md:justify-start gap-md">
+<div class="w-12 h-12 bg-primary flex items-center justify-center neo-brutalist-border">
+<span class="material-symbols-outlined text-on-primary" data-icon="bolt">bolt</span>
+</div>
+<span class="font-h2 text-h2 uppercase">UDUPI TITANS</span>
+</div>
+</div>
+</div>
+<!-- Result Card 3: Football -->
+<div class="bg-surface-container-low neo-brutalist-border overflow-hidden">
+<div class="bg-surface-container-highest px-md py-xs flex justify-between items-center match-divider">
+<div class="flex items-center gap-xs">
+<span class="material-symbols-outlined text-primary text-[20px]" data-icon="sports_soccer">sports_soccer</span>
+<span class="font-label-sm text-label-sm uppercase">Community Cup</span>
+</div>
+<span class="font-label-sm text-label-sm opacity-60">2 DAYS AGO</span>
+</div>
+<div class="p-lg grid grid-cols-1 md:grid-cols-12 items-center gap-md">
+<div class="md:col-span-4 flex items-center justify-between md:justify-end gap-md">
+<span class="font-h2 text-h2 uppercase text-right">SHIMOGA STARS</span>
+<div class="w-12 h-12 bg-primary flex items-center justify-center neo-brutalist-border">
+<span class="material-symbols-outlined text-on-primary" data-icon="star">star</span>
+</div>
+</div>
+<div class="md:col-span-4 flex flex-col items-center">
+<div class="flex items-center gap-md">
+<span class="scoreboard-num text-primary">3</span>
+<span class="font-h1 opacity-30 text-h1">-</span>
+<span class="scoreboard-num opacity-60">1</span>
+</div>
+<div class="bg-primary text-on-primary px-lg py-xs font-button uppercase mt-xs">CLEAN VICTORY</div>
+</div>
+<div class="md:col-span-4 flex items-center justify-between md:justify-start gap-md">
+<div class="w-12 h-12 bg-surface-container-highest flex items-center justify-center neo-brutalist-border opacity-60">
+<span class="material-symbols-outlined text-on-surface" data-icon="rocket">rocket</span>
+</div>
+<span class="font-h2 text-h2 uppercase opacity-60">BELAGAVI JETS</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Stats Grid (High Energy) -->
+<section class="grid grid-cols-2 gap-md pb-lg">
+<div class="bg-secondary-container p-lg neo-brutalist-border flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-on-secondary-container mb-xs">TOTAL MATCHES</span>
+<span class="font-display text-[64px] leading-none text-on-secondary-container">128</span>
+</div>
+<div class="bg-primary p-lg neo-brutalist-border flex flex-col">
+<span class="font-label-sm text-label-sm uppercase text-on-primary mb-xs">ACTIVE PLAYERS</span>
+<span class="font-display text-[64px] leading-none text-on-primary">852</span>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-gutter py-sm bg-background border-t-2 border-on-background">
+<!-- Booking -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-sm hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm text-label-sm uppercase mt-xs">Booking</span>
+</a>
+<!-- Challenges -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-sm hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="sports_handball">sports_handball</span>
+<span class="font-label-sm text-label-sm uppercase mt-xs">Challenges</span>
+</a>
+<!-- Scores (Active) -->
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary p-sm border-2 border-on-background shadow-[4px_4px_0px_0px_rgba(75,226,119,1)] translate-y-1 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard" data-weight="fill" style="font-variation-settings: 'FILL' 1;">leaderboard</span>
+<span class="font-label-sm text-label-sm uppercase mt-xs">Scores</span>
+</a>
+</nav>
+</body></html>

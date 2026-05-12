@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131313;
+            color: #e2e2e2;
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-secondary-container": "#ffaea8",
+                    "inverse-surface": "#e2e2e2",
+                    "surface-dim": "#131313",
+                    "on-background": "#e2e2e2",
+                    "on-secondary": "#68000a",
+                    "error": "#ffb4ab",
+                    "tertiary-fixed-dim": "#c6c6c7",
+                    "on-tertiary-container": "#3e4041",
+                    "inverse-primary": "#006e2f",
+                    "outline": "#869585",
+                    "on-surface": "#e2e2e2",
+                    "on-error": "#690005",
+                    "surface-container-lowest": "#0e0e0e",
+                    "surface-container-high": "#2a2a2a",
+                    "primary": "#4be277",
+                    "secondary-fixed-dim": "#ffb3ad",
+                    "primary-fixed-dim": "#4ae176",
+                    "surface": "#131313",
+                    "on-secondary-fixed": "#410004",
+                    "surface-container": "#1f1f1f",
+                    "secondary": "#ffb3ad",
+                    "tertiary-fixed": "#e2e2e2",
+                    "primary-fixed": "#6bff8f",
+                    "surface-tint": "#4ae176",
+                    "on-primary-fixed-variant": "#005321",
+                    "on-error-container": "#ffdad6",
+                    "background": "#131313",
+                    "on-primary": "#003915",
+                    "outline-variant": "#3d4a3d",
+                    "inverse-on-surface": "#303030",
+                    "secondary-container": "#a40217",
+                    "on-primary-fixed": "#002109",
+                    "tertiary": "#c7c7c7",
+                    "on-secondary-fixed-variant": "#930013",
+                    "on-tertiary-fixed": "#1a1c1c",
+                    "on-surface-variant": "#bccbb9",
+                    "surface-container-highest": "#353535",
+                    "secondary-fixed": "#ffdad7",
+                    "on-primary-container": "#004b1e",
+                    "surface-bright": "#393939",
+                    "primary-container": "#22c55e",
+                    "tertiary-container": "#abacac",
+                    "surface-container-low": "#1b1b1b",
+                    "on-tertiary": "#2f3131",
+                    "on-tertiary-fixed-variant": "#454747",
+                    "surface-variant": "#353535",
+                    "error-container": "#93000a"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin": "20px",
+                    "md": "16px",
+                    "xl": "40px",
+                    "lg": "24px",
+                    "unit": "4px",
+                    "sm": "8px",
+                    "xs": "4px",
+                    "gutter": "16px"
+            },
+            "fontFamily": {
+                    "h1": ["Lexend"],
+                    "display": ["Lexend"],
+                    "body-lg": ["Lexend"],
+                    "label-sm": ["Lexend"],
+                    "h2": ["Lexend"],
+                    "body-md": ["Lexend"],
+                    "button": ["Lexend"]
+            },
+            "fontSize": {
+                    "h1": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "display": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "800"}],
+                    "body-lg": ["18px", {"lineHeight": "1.5", "fontWeight": "500"}],
+                    "label-sm": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "h2": ["24px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                    "button": ["18px", {"lineHeight": "1", "fontWeight": "700"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 bg-background flex justify-between items-center px-margin py-md border-b-2 border-on-background">
+<div class="flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary" data-icon="sports_kabaddi">sports_kabaddi</span>
+<h1 class="font-display text-h1 font-extrabold text-primary tracking-tighter uppercase">KREEDA-ANKANA</h1>
+</div>
+<div class="flex items-center gap-md">
+<button class="active:scale-95 transition-transform hover:bg-surface-container p-xs">
+<span class="material-symbols-outlined text-on-surface" data-icon="notifications">notifications</span>
+</button>
+</div>
+</header>
+<main class="mt-[84px] px-margin py-lg">
+<!-- Section Header -->
+<div class="mb-lg">
+<h2 class="font-h1 text-h1 uppercase text-on-background border-l-4 border-primary pl-md">Match Challenges</h2>
+<p class="font-body-md text-on-surface-variant mt-xs">Respond to local rivalries or post your own.</p>
+</div>
+<!-- Feed of Challenge Cards -->
+<div class="flex flex-col gap-lg">
+<!-- Challenge Card 1: Cricket -->
+<article class="bg-surface border-2 border-on-background shadow-none relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-on-primary px-md py-xs font-label-sm uppercase">Cricket</div>
+<div class="p-lg">
+<div class="flex items-center gap-md mb-md">
+<img alt="Team Logo" class="w-16 h-16 border-2 border-on-background object-cover" data-alt="A gritty, high-contrast close-up portrait of a local cricket team logo stitched onto a weathered canvas texture. The lighting is harsh and dramatic, emphasizing the Neo-Brutalist aesthetic with deep shadows and vibrant green accents. The overall atmosphere is intense and sporty, reflecting the competitive spirit of grassroots athletics in a community stadium setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGEFAcuYJWEjdK2lDU-ivwCfPac3A505M3fXSEXwEtYvFOry1h_t3hr5aorxLJnfLJafbYTHsZ-bxWCX3zc_syeXbVc2WOMEG9SY72Zffs51tqnjKSOxucb-3IcnVVCCBAk5kC3L6arhQAzA21qu71a2AY20q6aa3xAye_ahstnuMgX5vdlMk34C-ratoqQ9t-SQqesT1qEvqcNFQYG5-xgAc3wKucPK93YGUZ8XoDSquW1PIGBsaPodSbDJOTB9bxqtufd7CNJ2M"/>
+<div>
+<h3 class="font-h2 text-h2 uppercase">VILLAGE WARRIORS</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm uppercase">Saturday • 09:00 AM</span>
+</div>
+</div>
+</div>
+<p class="font-body-lg text-on-surface mb-lg italic border-l-2 border-primary-container pl-md">"Seeking a local team for a high-intensity T20 clash. Bring your best spinners!"</p>
+<button class="w-full py-lg bg-primary text-on-primary font-button uppercase border-2 border-on-background active:translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(75,226,119,1)]">
+                        Reply to Challenge
+                    </button>
+</div>
+</article>
+<!-- Challenge Card 2: Volleyball -->
+<article class="bg-surface border-2 border-on-background shadow-none relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-secondary text-on-secondary px-md py-xs font-label-sm uppercase">Volleyball</div>
+<div class="p-lg">
+<div class="flex items-center gap-md mb-md">
+<img alt="Team Logo" class="w-16 h-16 border-2 border-on-background object-cover" data-alt="A powerful, low-angle shot of a volleyball hitting a sand court, captured with a high-speed shutter to freeze the action. The scene is bathed in a warm, late afternoon sun that creates long, dramatic shadows. The visual style is raw and energetic, utilizing a palette of deep blacks and earthy reds to match the gritty Neo-Brutalist design language of the sports app." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdUTvw5w2UlIYKPEVjokYvlnvs4RxXsf2BU7w-SR-a3Xzi6DoY4UZmp0H9572I_HYyDwjcHKFB5eUfXJg_yIZBewbRpENSFLESCvAY5GSOTxCLfzmRIT27FMvMXUGuReeIZZENQC3XSI_KO8wdLQVa8YjoVgiw008VNc0gaMuqtqVnKqj_C5e4dXT-WnWUmX4oj8jFdFYkwIk2VJFnJy45hm1bZNJakagsYDpL9gAPsJ21Ko5ODjqcoglCRFckSErjpAVKZ3rEZ0w"/>
+<div>
+<h3 class="font-h2 text-h2 uppercase">SPIKE LEGENDS</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm uppercase">Sunday • 04:30 PM</span>
+</div>
+</div>
+</div>
+<p class="font-body-lg text-on-surface mb-lg italic border-l-2 border-secondary pl-md">"Friendly Volleyball match this Sunday! Looking for a 6-man squad to test our new rotation."</p>
+<button class="w-full py-lg bg-primary text-on-primary font-button uppercase border-2 border-on-background active:translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(75,226,119,1)]">
+                        Reply to Challenge
+                    </button>
+</div>
+</article>
+<!-- Challenge Card 3: Cricket -->
+<article class="bg-surface border-2 border-on-background shadow-none relative overflow-hidden">
+<div class="absolute top-0 right-0 bg-primary text-on-primary px-md py-xs font-label-sm uppercase">Cricket</div>
+<div class="p-lg">
+<div class="flex items-center gap-md mb-md">
+<img alt="Team Logo" class="w-16 h-16 border-2 border-on-background object-cover" data-alt="A minimalist digital graphic of a stadium under bright floodlights, characterized by sharp geometric lines and a high-contrast dark theme. The light reflects off the grass in vibrant green streaks, while the surrounding darkness is rendered in deep charcoal. The mood is expectant and professional, designed to fit a rugged, village-sports scoreboard interface." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6JTOQKaQXoUtXujRQch0Zc6ReEIxTkk1-mKccx1XbZTWCKfewLuytS3fWSG2GF2pCs0egC-tsJHTNllrlvIswWHBCc6lnLO4hank8ovkb936-yHxNUk4cnnL5UQghPtPeHs71PoiKCNSr9OgIWlQVAjiN7L0lfbsy1-YLNfkqtiZohFMz1rbrNUH9C5NsOi8cVKgmdO76sovh29IJkd1jvQBi-rnttDywOJDWOsPvRgOhUXT00c6CJqZ5XPVPN-YjHeUQhcT9Nh4"/>
+<div>
+<h3 class="font-h2 text-h2 uppercase">KREEDA CLUB</h3>
+<div class="flex items-center gap-xs text-on-surface-variant">
+<span class="material-symbols-outlined text-sm" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm uppercase">Monday • 07:00 AM</span>
+</div>
+</div>
+</div>
+<p class="font-body-lg text-on-surface mb-lg italic border-l-2 border-primary-container pl-md">"Early morning nets and match practice. We have 3 open slots for bowlers."</p>
+<button class="w-full py-lg bg-primary text-on-primary font-button uppercase border-2 border-on-background active:translate-y-1 transition-all shadow-[4px_4px_0px_0px_rgba(75,226,119,1)]">
+                        Reply to Challenge
+                    </button>
+</div>
+</article>
+</div>
+</main>
+<!-- Floating Action Button (FAB) -->
+<!-- Suppressed on Details/Profile as per rule, but active here for the 'Post' action on a feed screen -->
+<button class="fixed bottom-24 right-margin w-16 h-16 bg-primary text-on-primary border-4 border-on-background flex items-center justify-center shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] active:translate-y-1 active:shadow-none transition-all z-40">
+<span class="material-symbols-outlined text-[32px]" data-icon="add">add</span>
+</button>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 bg-background flex justify-around items-center px-gutter py-sm border-t-2 border-on-background">
+<!-- Booking Tab -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-sm hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+<span class="font-label-sm text-label-sm uppercase mt-xs">Booking</span>
+</a>
+<!-- Challenges Tab (Active) -->
+<a class="flex flex-col items-center justify-center bg-primary text-on-primary p-sm border-2 border-on-background shadow-[4px_4px_0px_0px_rgba(75,226,119,1)] translate-y-1" href="#">
+<span class="material-symbols-outlined" data-icon="sports_handball" data-weight="fill" style="font-variation-settings: 'FILL' 1;">sports_handball</span>
+<span class="font-label-sm text-label-sm uppercase mt-xs">Challenges</span>
+</a>
+<!-- Scores Tab -->
+<a class="flex flex-col items-center justify-center text-on-surface-variant p-sm hover:bg-surface-container-highest transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="leaderboard">leaderboard</span>
+<span class="font-label-sm text-label-sm uppercase mt-xs">Scores</span>
+</a>
+</nav>
+</body></html>
